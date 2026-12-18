@@ -61,7 +61,7 @@ api-estados-ibge/
 
 Os dados dos estados são obtidos diretamente da API do IBGE durante a execução da aplicação.
 
-Link de acesso no Netlify: javascript-puro-webservices-api.netlify.app
+Link de acesso no Netlify: https://javascript-puro-webservices-api.netlify.app/
 
 ---
 
